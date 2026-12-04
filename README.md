@@ -175,8 +175,9 @@ TODO:
 - [x] Create node that can process image with ONNX runtime for object detection
 - [x] Create node that can publish video feeds
 - [x] Create node that can visualize video feed with predictions
-- [ ] Depth estimation
-- [ ] 3D segmentation
+- [x] Depth estimation
+- [x] 3D segmentation
+- [ ] Fusing detection/segmentation with Point Clouds
 
 ---
 ## Acknowledgements
